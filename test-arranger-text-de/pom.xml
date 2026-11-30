@@ -21,7 +21,7 @@
     <parent>
         <groupId>com.ocadotechnology.gembus</groupId>
         <artifactId>test-arranger-parent</artifactId>
-        <version>1.7.3-SNAPSHOT</version>
+        <version>${revision}</version>
     </parent>
     <artifactId>test-arranger-text-de</artifactId>
     <packaging>jar</packaging>
