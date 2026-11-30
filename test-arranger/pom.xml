@@ -31,6 +31,7 @@
 
     <properties>
         <kotlin.version>2.4.10</kotlin.version>
+        <kotlin.language.version>2.2</kotlin.language.version>
         <easy-random.version>7.1.1</easy-random.version>
     </properties>
 
@@ -80,7 +81,7 @@
         </dependency>
         <dependency>
             <groupId>org.jetbrains.kotlin</groupId>
-            <artifactId>kotlin-stdlib-jdk8</artifactId>
+            <artifactId>kotlin-stdlib</artifactId>
             <version>${kotlin.version}</version>
         </dependency>
         <dependency>
@@ -122,6 +123,11 @@
                 <artifactId>kotlin-maven-plugin</artifactId>
                 <groupId>org.jetbrains.kotlin</groupId>
                 <version>${kotlin.version}</version>
+                <configuration>
+                    <!-- the compiler is newer, but the Kotlin metadata stays readable by the Kotlin compilers from 2.2 -->
+                    <languageVersion>${kotlin.language.version}</languageVersion>
+                    <apiVersion>${kotlin.language.version}</apiVersion>
+                </configuration>
                 <executions>
                     <execution>
                         <id>compile</id>
