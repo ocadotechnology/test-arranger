@@ -56,14 +56,14 @@ product.setBrand("Ocado");
 <dependency>
     <groupId>com.ocadotechnology.gembus</groupId>
   <artifactId>test-arranger</artifactId>
-  <version>1.7.2</version>
+  <version>1.7.3</version>
 </dependency>
 ```
 
 ### Gradle
 
 ```groovy
-testImplementation 'com.ocadotechnology.gembus:test-arranger:1.7.2'
+testImplementation 'com.ocadotechnology.gembus:test-arranger:1.7.3'
 ```
 
 ## Features
@@ -82,6 +82,7 @@ Some of the possible calls are listed below:
 |```Arranger.someObjects(Product.class, 7)```|```someObjects<Product>(7)```| a stream of size 7 of instances of Product                                                                                                                                                                                                                                                                                                                                                                                 |
 |```Arranger.someEmail()```|```someEmail()```| a string containing email address                                                                                                                                                                                                                                                                                                                                                                                          |
 |```Arranger.someLong()```|```someLong()```| a pseudo random number of type long                                                                                                                                                                                                                                                                                                                                                                                        |
+|```Arranger.someBigDecimal(min, max)```|```someBigDecimal(min, max)```| a BigDecimal from the range between `min` (inclusive) and `max` (exclusive), with the scale of the more precise of the two bounds; throws `IllegalArgumentException` when `min` is not lower than `max` |
 |```Arranger.someFrom(listOfCategories)```|```someFrom(listOfCategories)```| an entry form the listOfCategories                                                                                                                                                                                                                                                                                                                                                                                         |
 |```Arranger.someText()```|```someText()```| a string generated from a Markov Chain; by default, it is a very simple chain, but adding a `test-arranger-text-{lang}` artifact (`en`, `pl` or `de`) to the test dependencies switches to a word based chain of that language, see [Texts in a natural language](#texts-in-a-natural-language) |
 | - |```some<Product> {name = "not so random"}```| an instance of Product with all fields filled with random values except for `name` which is set to "not so random", this syntax can be used to set as many fields of the object as necessary, but each of the objects must be mutable                                                                                                                                                                                      |
