@@ -197,7 +197,7 @@ Order expeditedVipOrder = Rearranger.copy(vipOrder, Map.of(
 
 `Arranger.someText()` generates texts with a Markov chain.
 The default chain is a very simple placeholder.
-To get texts that look like a natural language, add one of the artifacts with a word based chain to the test dependencies:
+To get texts that look like a natural language, add one of the artifacts with a word based chain to the test dependencies, e.g.:
 
 ```xml
 <dependency>
