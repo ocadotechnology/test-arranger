@@ -30,7 +30,7 @@
     <url>https://github.com/ocadotechnology/test-arranger</url>
 
     <properties>
-        <kotlin.version>2.4.10</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <kotlin.language.version>2.2</kotlin.language.version>
         <easy-random.version>7.1.1</easy-random.version>
     </properties>
